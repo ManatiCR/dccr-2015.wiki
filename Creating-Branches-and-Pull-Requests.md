@@ -15,5 +15,7 @@ Once a reviewer has reviewed the work, they will leave a comment either with fix
 When your code has been merged; you can pull it from github to your local environment and push it back to pantheon.
 
 `git checkout master
+
  git pull origin master
+
  git push pantheon master`
