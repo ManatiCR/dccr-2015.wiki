@@ -2,7 +2,7 @@
 
 Create all new branches from the "master" branch, as that will be our default branch for the project.
 
-All branches should be made in the form of ###-short-decription, where the ### is the issue ID in Jira. For example, if I was working on Issue #67, which creates Facebook login, I would create the branch 067-facebook-login.
+All branches should be made in the form of ###-short-decription, where the ### is the issue ID in Jira. For example, if I was working on Issue #2, which creates Inscription Form, I would create the branch 067-inscription-form.
 
 When creating a Pull Request, ensure to have the following information on the Pull Request:
 
