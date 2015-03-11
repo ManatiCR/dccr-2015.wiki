@@ -3,6 +3,7 @@ Pull the repo from https://github.com/ManatiCR/dccr-2015 with the following git 
 `git clone git@github.com:ManatiCR/dccr-2015.git`
 
 Besides that; you should add the pantheon remote to your repo:
+
 `git remote add pantheon <url>`
 
 # Getting a database 
