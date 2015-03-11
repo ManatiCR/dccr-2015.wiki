@@ -11,3 +11,9 @@ When creating a Pull Request, ensure to have the following information on the Pu
     * Any other usefull information
 
 Once a reviewer has reviewed the work, they will leave a comment either with fixes to be made, or with a funny gif that shows they are happy with the work. At this point, it is your responsibility to merge in the code, and DELETE the branch that it was on.
+
+When your code has been merged; you can pull it from github to your local environment and push it back to pantheon.
+
+`git checkout master`
+`git pull origin master`
+`git push pantheon master`
