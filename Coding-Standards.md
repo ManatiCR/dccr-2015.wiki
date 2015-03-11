@@ -3,4 +3,4 @@ We will be adhering to the [Drupal Coding Standards](https://drupal.org/coding-s
 Please aim to encapsulate thin vertical slices of functionality with your features and modules. The aim is that targeted functionality is added or taken away by enabling a module.
 
 Please ensure that all custom modules are places within the sites/all/modules/custom folder, and start with "dccr_".
-* Features
+* [Features](https://github.com/ManatiCR/dccr-2015/wiki/Features)
